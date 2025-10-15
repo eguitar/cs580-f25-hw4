@@ -1,4 +1,4 @@
-package cs580-f25-hw4.q1;
+package cs580f25hw4.src.q1;
 
 public class Payment {
     
